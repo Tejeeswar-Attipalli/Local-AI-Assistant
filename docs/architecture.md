@@ -172,4 +172,4 @@ This makes it easier to troubleshoot individual components and replace or modify
 
 ## 9. Architecture Diagram
 
-See the architecture diagram in the project README or the repository's `diagrams` directory.
+See the architecture diagram in the project README or the repository's `Detailed_Structure.png` directory.
